@@ -1,0 +1,122 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.WHY_ATTENDO{
+width: 100vw;
+background-color: #EFF6FF;
+margin: auto;
+}
+.tital_why{
+font-size: 36px;
+text-align: center;
+
+}
+.prj_wht{
+    font-size: 20px;
+color: #ABABAB;
+text-align: center;
+
+}
+.pairnt_why{
+display: flex;
+flex-wrap: wrap;
+justify-content:space-around;
+
+}
+.tt{
+font-size: 64px;}
+.pp{
+font-size: 55px;}
+.bod{
+margin-left: 50px;
+}
+.shuld{
+width: 350px;
+height: 230px;
+margin-left: 50px;
+margin-top: 10px;
+border-radius: 10px;
+background-color: rgb(255, 255, 255);
+padding: 10px;
+}
+.shuld p{color: #ABABAB;}
+
+
+@media(max-width:567px){
+.pairnt_why{flex-direction: column;}
+.shuld{
+width: 280px;
+height: 220px;
+margin-left: 10px;
+background-color: rgb(255, 255, 255);
+margin-top: 40px;
+}
+.pp{
+font-size: 25px;
+margin:0px;}
+.tt{
+font-size:30px;}
+.bod{
+margin-left: 0px;
+}
+.end .tital_how{
+font-size: 25px;
+}
+.end .prj_how{
+font-size: 18px;
+}
+}
+.how{
+width: 100vw;
+text-align: center;
+margin: auto;
+margin-top: 20px;
+}
+.tital_how{
+font-size: 36px;
+}
+.prj_how{
+    font-size: 20px;
+color: #ABABAB;
+}
+.how .shuld{
+    height: 260px;
+}
+
+.designed{
+margin-top: -60px;
+width: 100vw;
+background-color: #EFF6FF;
+margin: auto;
+text-align: center;
+
+}
+.pairant_works{
+display: flex;
+flex-wrap: wrap;
+justify-content:space-evenly;
+
+}
+.kk{
+font-size: 30px;
+
+}
+.designed .shuldd{
+width: 130px;
+    height: 90px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 15px;
+padding: 10px;
+border-radius: 8px;
+}
+.but{
+background-color: black;
+}
+.end{
+margin-top: 20px;
+background-color: #0d679f;
+height: 100px;
+}
